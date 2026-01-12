@@ -1,0 +1,27 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap");
+
+.font {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 400;
+  font-style: bold;
+  font-size: 14px;
+  line-height: 130%;
+  letter-spacing: 0px;
+  vertical-align: middle;
+  text-edge: normal;
+}
+
+/* For Chrome, Safari, Opera, and Edge (WebKit) */
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* For IE, Edge (legacy), and Firefox */
+.hide-scrollbar {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+
+.button:hover {
+  background-color: #ffd84d !important;
+}
